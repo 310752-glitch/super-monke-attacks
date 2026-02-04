@@ -1,0 +1,430 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="1t3;q#ZH8bmTR=UyD6(/">Player</variable><variable type="KIND_SpriteKind" id=",0bX5i6Vx~iM#r%O!g`7">Projectile</variable><variable type="KIND_SpriteKind" id="w-7QMtqQP8G?g|iE_e0j">Food</variable><variable type="KIND_SpriteKind" id="u6@W)+QTBy#G%Pc(IofM">Enemy</variable><variable type="KIND_SpriteKind" id="4rw`p8=$c{y6Z60_GXHF">Satellite</variable><variable type="KIND_SpriteKind" id="@,s0C|%TtQ@Eis1h4s6s">StatusBar</variable><variable id="{QrZF.2/7G9D`SLBOSF{">mySprite</variable><variable id=",$mZaS)5w5i5/:-=W25]">bad fruit</variable><variable id="_Gbt0[3MkU9v~@4MDd@3">mySat</variable><variable id="6(aiWhhXQM5V-=$:Wg=t">sprite</variable><variable id="=~pRiaXa^eZJ#fx$OL5.">statusbar</variable><variable type="KIND_StatusBarKind" id="vmqqdH]?8NKgGlGY1=gH">Health</variable><variable type="KIND_StatusBarKind" id="=DZ~Xt~3gQ[i-1g=Wckr">Energy</variable><variable type="KIND_StatusBarKind" id="F)9rAxN01+YORThuwKJM">Magic</variable><variable type="KIND_StatusBarKind" id="Axs4yr,O7]d*(vRma]uG">EnemyHealth</variable></variables><block type="function_definition" id="wM2Tvp!)C`2c4raC.#@C" x="419" y="-232"><mutation name="loadlevel2" functionid="N`Y}p!X#JT;Dt^;wusN$"><arg name="myLocation" id="klYTT#/BO)k(;mGi4#FG" type="tiles.Location"></arg></mutation><field name="function_name">loadlevel2</field><value name="klYTT#/BO)k(;mGi4#FG"><block type="argument_reporter_custom" id="rHXOy5H_Z9phB/xxDVa7"><mutation duplicateondrag="true" typename="tiles.Location"></mutation><field name="VALUE">myLocation</field></block></value><statement name="STACK"><block type="spritesetpos" id="#QNwKQE=_tKNDoz#t|z7"><value name="sprite"><block type="variables_get" id="W+rY$=W~k+.}xSb8gKIj"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="x"><shadow type="positionPicker" id="3PWe9#s4=FO2TE?jy1w9"><field name="index">0</field></shadow></value><value name="y"><shadow type="positionPicker" id="(=3ub%;{rl?spA-XI9V/"><field name="index">0</field></shadow></value></block></statement></block><block type="pxt-on-start" id="5,{O1=o83H6a7P=%j;d]" x="0" y="0"><statement name="HANDLER"><block type="arcade_story_start_cutscene" id="epR}CoT%|0dIS#$OUrnx"><statement name="HANDLER"><block type="game_show_long_text" id="mZ3l}MlnHQ=[?Af}X=18"><field name="layout">DialogLayout.Bottom</field><value name="str"><shadow type="text" id=":Pr~%)s}8U^5w1^sv|Xi"><field name="TEXT">vro i just wanted to sleep at an hotel man</field></shadow></value><next><block type="gamesetbackgroundimage" id="l/DeCD9R9-f0Sd|YLcBA"><value name="img"><shadow type="background_image_picker" id="y2?Vw2;d_4b9327I}zQu"><field name="img">img`
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccffccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccf.ccccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccf..cccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccf...ccccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccf....cccccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccf.....fcccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccffccccccccccccccf.......ccccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccffffffff....cccccc.cccccc.f........cccccccccccccccccccccccccccccccccc
+ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccfffff.......................f..f........cccccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.............................f.f..........cccccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.................................f.f............cccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc...................................f.f.............ccccccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.....................................f.f..............cccccccccccccccccccccccccccc
+ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc......................................f.f................cccccccccccccccccccccccccc
+cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.........................................f.f.................ccccccccccccccccccccccccc
+fcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc..........................................f.f..................fccccccccccccccccccccccc
+...cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc............................................f.f....................cccccccccccccccccccccc
+......cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc.............................................f.f.....................ccccccccccccccccccccc
+..........ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc..............................................f.f.......................ccccccccccccccccccc
+.............cccccccccccccccccccccccccccccccccccccccccccccccccccccccc..............................................f..........................cccccccccccccccccc
+...............cccccccccccccccccccccccccccccccccccccccccccccccccccc................................................f............................cccccccccccccccc
+..................cccccccccccccccccccccccccccccccccccccccccccccccc.................................................f.............................ccccccccccccccc
+......................cccccccccccccccccccccccccccccccccccccccccccf.................................................f...............................ccccccccccccc
+..........................cccccccccccccccccccccccccccccccccccccccf.................................................f................................cccccccccccc
+............................ccccccccccccccccccccccccccccccccccccf..................................................f......55555......................fcccccccccc
+.............................cccccccccccccccccccccccccccccccccccf..................................................f......55555.......................fccccccccc
+..............................ccccccccccccccccccccccccccccccccccf..................................................f......55555.........................cccccccc
+...............................cccccccccccccccccccccccccccccccccf..................................................f......55555..........................fcccccc
+...............................cccccccccccccccccccccccccccccccccf..................................................f......55555................55555......fccccc
+................................ccccccccccccccccccccccccccccccccf..........55..............555555555555555.........f......55555................55555.......fcccc
+.................................cccccccccccccccccccccccccccccccf....5..555555.............55............5.........f......55555................55555........fccc
+..................................ccccccccccccccccccccccccccccccf..55555...555............5555555.5......5.........f......55555................55555........fccc
+...................................cccccccccccccccccccccccccccccf....55.5.5555............55555555555....5.........f......55555................55555........cccc
+...................................fccccccccccccccccccccccccccccf....555555555............5555555555.....5.........f......55555................55555........cccc
+...................................fccccccccccccccccccccccccccccf....5555...55............5555555555.....5.........f......55555................55555.......ccccc
+...................................fccccccccccccccccccccccccccccc....55......5............555.555........5.........f......55555................55555......cccccc
+...................................ccccccccccccccccccccfccccccccc....5...55555............5..............5.........f......55555555555555555555555555......cccccc
+...................................ccccccccccccccccccc.fccccccccc....55555................5..............5.........f......55555555555555555555555555......cccccc
+...................................ccccccccccccccccc...fccccccccc....55...................5............555.........f......55555555555555555555555555......cccccc
+.....................55555555......cccccccccccccccc....fcccccccccf........................5555555555555...........f.......55555555555555555555555555......cccccc
+...........55555555..55555555......ccccccccccccccc.....fcccccccccf........................5.......................f.......55555555555555555555555555......cccccc
+...........55555555..55555555......ccccccccccccc........fccccccccf................................................f.......55555...........5555555555.......ccccc
+555555555.555555555..55555555.....cccccccccccc..........fccccccccf................................................f.......55555............555555555........cccc
+555555555.555555555..55555555.....ccccccccccc...........fccccccccf................................................f.......55555................55555........cccc
+555555555.555555555...............cccccccccc............fccccccccf................................................f.......55555................55555........cccc
+555555555.........................ccccccff..............fccccccccf...555555555....................................f.......55555................55555........cccc
+555555555.........................ccccccf...............fccccccccf...555555555....................................f.......55555................55555........cccc
+..................................cccccf................fccccccccf...555555555....55555......55555555555..........f.......55555................55555........cccc
+..................................ccccc.................fccccccf.....555555555....55555......55555555555..........f.......55555................55555........cccc
+...55555..........................ccccc.................fccccc.......555555555....55555......55555555555..........ff......55555................55555........cccc
+..555555.55555555.................ccccc.................f.ff......................55555......55555555555..........f.......55555................55555........cccc
+.5555555.55555555..................ff...................f.........................55555......55555555555..........f.......55555..............................ccc
+.5555555.55555555...555555555......f....................f.........................................................f.......55555......55555...................ccc
+.5555555.55555555...555555555......f.999999999999999....f.........................55555...........................f..................55555...................ccc
+.5555555.55555555...555555555......f.999999999999999....f.........................55555...........................f..................55555...................ccc
+.555555.............555555555......f.999999999999999....f.........................55555...........................f..................55555...................ccc
+....................555555555......f.999999999999959....f.........................55555..........................f...................55555...................ccc
+...................................f.999999999999999....f...........5555555555....55555..........................f...................55555...................ccc
+...................................f..99999999999999....f...........5555555555..............55555555555..........f...................55555...................ccc
+...................................f.......9............f...........5555555555..............55555555555..........f...................55555...................ccc
+...................................f....................f...........5555555555..............55555555555..........f...................55555...................ccc
+...................................f...............9....f...........5555555555..............55555555555..........f....555555555555...55555..555555555555.....ccc
+.5555555...5555555...55555555......f....9.........99....f...................................55555555555.........f.....555555555555...55555..555555555555.....ccc
+55555555...5555555...55555555......f....9.........9.99..f.........................................55555.........f.....555555555555...55555..555555555555.....ccc
+55555555...5555555...55555555......f....9.........999...f.......................................................f.....555555555555...55555..555555555555.....ccc
+55555555...5555555...55555555......f....9......999999....f......................................................f.....555555555555...55555..555555555555.....ccc
+55555555...5555555...55555555......f....9......99.999....f......................................................f.....555555555555...55555..555555555555.....ccc
+555555.............................f....9......999999....f........................55555.........................f.....555555555555...55555..555555555555.....ccc
+...................................f....9......999999....f.......555555555555.....55555.............55555.......f.....555555555555...55555..555555555555.....ccc
+...................................f....9......999999....f.......555555555555.....55555....55555555555555.......f.....55555555555....55555..555555555555.....ccc
+5555555....555555....55555555......f....9......999999....f.......555555555555.....55555....55555555555555.......f....................55555....555555555......ccc
+5555555....555555....55555555......f....9......999999....f.......555555555555.....55555....55555555555555........f...................55555.....................f
+5555555....555555....55555555......f....9......99999.....f.......555555555555..............55555555555555........f...................55555.....................f
+5555555....555555....55555555......f....9......99999.....f.................................55555555555555........f...................55555.....................f
+5555555....555555....55555555......f....9......99999.....f.......................................................f...................55555.....................f
+...................................f....9......99999.....f.......................................................f...................55555.....................f
+...................................f....9.....999.99.....f......5555555555555....................................f...................55555.....................f
+...................................f....9.....999999.....f......5555555555555......55555.....55555555555555555....f............................................f
+...................................f....9.....999999.....f......5555555555555......55555.....55555555555555555....f............................................f
+...................................f....9.....999999.....f......5555555555555......55555.....55555555555555555....f............................................f
+...................................f....9.....999999.....f......5555555555555......55555.....55555555555555555....f............................................f
+...................................f....9.....999999.....f.........................55555.....55555555555555555....f...555555555555555555555555555555555555.....f
+...................................f....9.....99.999.....f........................................................f...555555555555555555555555555555555555.....f
+...................................f....9.....999999.....f.........................................................f..555555555555555555555555555555555555.....f
+...................................f....9.....999999.....f.........................................................f..555555555555555555555555555555555555.....f
+...................................f....9......99999.....f.........................................................f..555555555555555555555555555555555555.....f
+...................................f....9......99999.....f.........................................................f...........................................f
+...................................f....9......99999.....f.........................................................f...........................................f
+...................................f....9......99999.....f..........................................................f..........................................f
+...................................f....9.....9999999....f..........................................................f..........................................f
+...................................f....9.....9999999....f..........................................................f..........................................f
+...................................f....9.....9999999....f..........................................................f..........................................f
+...................................f....9.....99.........f..........................................................f..........................................f
+...................................f....9.................f.........................................................f..........................................f
+...................................f....9.................f.........................................................f..........................................f
+...................................f....9.................f.........................................................f..........................................f
+...................................f......................f..........................................................f.........................................f
+...................................f......................f..........................................................f.........................................f
+...................................f......................f..........................................................f.........................................f
+...................................f......................f..........................................................f.........................................f
+...................................f......................f..........................................................f.........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f...........................................................f........................................f
+...................................f......................f............................................................f.......................................f
+...................................f.......................f...................................................................................................f
+...................................f............................................................................................................................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="game_show_long_text" id="w-JseVh_YpLwd_K:~{O?"><field name="layout">DialogLayout.Bottom</field><value name="str"><shadow type="text" id=",,a[Ja9rMgNe^M857lW|"><field name="TEXT">Avoid the apples and eat bananas to throw the peel at the enemy!</field></shadow></value></block></next></block></next></block></statement><next><block type="set_current_tilemap" id="6$0xI0FvAM,Gl=3WzEHZ"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="f8Fa%}vG_cQJpQMx:k(/"><field name="tilemap">tilemap`level2`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level2"}}</data></shadow></value><next><block type="variables_set" id="Uf=*lLN4o+@#MhiYl#=l"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field><value name="VALUE"><shadow type="math_number" id="5z1Dp9]7aRA:H2h(dKrz"><field name="NUM">0</field></shadow><block type="spritescreate" id="=M,Z90tl~4g6G*)^8:J6"><value name="img"><shadow type="screen_image_picker" id="z!,@bup1Xn.Wi7!p}7+c"><field name="img">assets.image`small monke`</field><data>{"commentRefs":[],"fieldData":{"img":"myImages.image1"}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="uaJzH@RPDc$]M6}:dFlP"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="gamecountdown" id="q{-/|#B3C;ELusP,KwBf"><value name="duration"><shadow type="math_number" id="cpP~`6[rY.P`!i1`0qU*"><field name="NUM">20</field></shadow></value><next><block type="hudSetLife" id="UAwc$)z5dBt-Be:vnT+a"><value name="value"><shadow type="math_number" id="Zp5+$qhD68^vy%E-IEYI"><field name="NUM">5</field></shadow></value><next><block type="variables_set" id="u~,cCytWVYidc!GHqPy|"><field name="VAR" id="=~pRiaXa^eZJ#fx$OL5.">statusbar</field><value name="VALUE"><shadow type="math_number" id="+I:7Zk=K@8;A`)Q=Yj{L"><field name="NUM">0</field></shadow><block type="statusbars_create" id="3+l?_U8Nv.,mv#(o|.ho"><value name="width"><shadow type="math_number" id="2Tu)Wq{N1d[jw*1S4AGM"><field name="NUM">20</field></shadow></value><value name="height"><shadow type="math_number" id="}gtC~!sQQN1_H}ccFApP"><field name="NUM">4</field></shadow></value><value name="kind"><shadow type="statusbars_kind" id="UcWWM3EK7WfW7?-^SAhj"><field name="MEMBER">Health</field></shadow></value></block></value><next><block type="statusbars_attachToSprite" id="RkAIX+0@:]g=glW[BGYm"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="this"><block type="variables_get" id="z*{%*kbSxX~6#m!9q[pR"><field name="VAR" id="=~pRiaXa^eZJ#fx$OL5.">statusbar</field></block></value><value name="toFollow"><block type="variables_get" id="oahNWa~Z(X99c~Tm}+fX"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="padding"><shadow type="math_number" id="8JgU)KsRJbQs@g0QQQj$"><field name="NUM">0</field></shadow></value><value name="offset"><shadow type="math_number" id="H]PROl1Y}grM1%S!UH:g"><field name="NUM">0</field></shadow></value><next><block type="spritesetpos" id="iw0|M]4AV4.luKRiq%vb"><value name="sprite"><block type="variables_get" id="%:^I_]9Jh/G9m.y[72Dd"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="x"><shadow type="positionPicker" id="-!aY7Su|haGQ-oSdv(=U"><field name="index">24</field></shadow></value><value name="y"><shadow type="positionPicker" id="u5ps2XyHX5U{c;DR%X|b"><field name="index">150</field></shadow></value><next><block type="camerafollow" id="=;SYaRUy;ZmEUzRn-6kq"><value name="sprite"><block type="variables_get" id="*6N#I#xmEx_U=~[{i.^I"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><next><block type="Sprite_blockCombine_set" id="(~`dBlM*h].,T{Vm#eZk"><field name="property">Sprite.ay@set</field><value name="mySprite"><block type="variables_get" id="WskmG!jFky6kxl_+`/w^"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="value"><shadow type="math_number" id="59!g]C1Lkx{jkH=?`inS"><field name="NUM">300</field></shadow></value><next><block type="game_control_sprite" id="2j{p]y(fMGq`8v1=b|k9"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="2" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="Bgo`XcJs|)C9yqnBv~qM"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id=".2No4iQ3M{1GU$M68jX("><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="/v7QzEm~MU;A[U:pXQO,"><field name="speed">0</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="gamecountdownevent" id="kuO7lz]*8!yCakZw-n??" x="770" y="-7"><statement name="HANDLER"><block type="controls_if" id="(4`!yg{@vQsLkzV)RI(;"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="-SBzO]U:z?H$cD|?{(lT"><field name="BOOL">TRUE</field></shadow><block type="pihaslife" id="UQsJ[^I|`L#+6O(Svp;("><field name="player">info.player1</field></block></value></block></statement></block><block type="keyonevent" id="vl!{D_}@^S7X?=r#KGL_" x="1235" y="150"><field name="button">controller.right</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="controls_if" id="fJzg|^SO?F@OaxfLhO,{"><value name="IF0"><shadow type="logic_boolean" id="mJwmI/a@-n4_(6QAbScc"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="MNv[bO#Ngkq=GXZ9,J)]"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="HmuJBN$ZNA_XNsZeW|KA"><field name="NUM">0</field></shadow><block type="Sprite_blockCombine_get" id="zO9SL+)xWau.ol~8I|$}"><field name="property">Sprite.vy</field><value name="mySprite"><block type="variables_get" id="Jj`keS7UmIE0/nI2^ALz"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value></block></value><value name="B"><shadow type="math_number" id="2H]]Ny8-(GCjxs2/qt8/"><field name="NUM">0</field></shadow></value></block></value><statement name="DO0"><block type="Sprite_blockCombine_set" id="tL{^tM/}j[HD3m9i!Fw}"><field name="property">Sprite.vy@set</field><value name="mySprite"><block type="variables_get" id="]@Lp+HB|9tx.]74gzg__"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="value"><shadow type="math_number" id="Zu(-/X$!/Us:(Z7j0][["><field name="NUM">-150</field></shadow></value></block></statement><next><block type="run_image_animation" id="lDQtV3up^Xos*.,L4kFh"><value name="sprite"><block type="variables_get" id=".y;VO@gTfO_wd`w*uf(K"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="frames"><shadow type="animation_editor" id="aW?*(3Hful.m@(BrgB(1"><field name="frames">[img`
+. . . . . . . f f f f f . . . . 
+. . . . . . f e e e e e f . . . 
+. . . . . f e e e d d d d f . . 
+. . . . f f e e d f d d f d c . 
+. . . f d d e e d f d d f d c . 
+. . . c d b e e d d d d e e d c 
+f f . c d b e e d d c d d d d c 
+f e f . c f e e d d d c c c c c 
+f e f . . f f e e d d d d d f . 
+f e f . f e e e e f f f f f . . 
+f e f f e e e e e e e f . . . . 
+. f f e e e e f e f f e f . . . 
+. . f e e e e f e f f e f . . . 
+. . . f e f f b d f b d f . . . 
+. . . f d b b d d c d d f . . . 
+. . . f f f f f f f f f . . . . 
+`,img`
+. . . . . . . f f f f f . . . . 
+. . . . . . f e e e e e f . . . 
+. . . . . f e e e d d d d f . . 
+. . . . . f e e d f d d f d c . 
+. . . . f f e e d f d d f d c . 
+. . . f d d e e d d d d e e d c 
+. . . c d b e e d d c d d d d c 
+f f . c d b e e e d d c c c c c 
+f e f . c f f e e e d d d d f . 
+f e f . f e e e e f f f f f f . 
+f e f f e e e e e e e f f f f . 
+. f f e e e e f e f d d f d d f 
+. . f e e e e f e f b d f b d f 
+. . f e f f f f f f f f f f f f 
+. . f d d c f . . . . . . . . . 
+. . f f f f . . . . . . . . . . 
+`,img`
+. . . . . . . f f f f f . . . . 
+. . . . . . f e e e e e f . . . 
+. . . . f f e e e d d d d f . . 
+. . . f d d e e d d d d d d c . 
+. . . c d b e e d f d d f d c . 
+f f . c d b e e d f d d f d d c 
+f e f . c f e e d d d d e e d c 
+f e f . . f e e e d c d d d d c 
+f e f . . f f e e e d c c c f . 
+f e f . f e e e e f f f f f . . 
+. f f f e e e e e e e f . . . . 
+. . f e e e e f e e f e f f . . 
+. . f e e e f f f e e f f e f . 
+. f b f f f f f f c d d b d d f 
+. f d d c f . . f d d d c d d f 
+. . f f f . . . f f f f f f f . 
+`,img`
+. . . . . . . f f f f f . . . . 
+. . . . f f f e e e e e f . . . 
+. . . f d d e e e e d d d f . . 
+. . . c d b e e e d d d d d c . 
+. . . c d b e e d d d d d d c . 
+. f f . c f e e d f d d f d d c 
+f e f . . f e e d f d d f d d c 
+f e f . . f e e d d d d e e d c 
+f e f . . f f e e d c d d d f . 
+f e f . f e e e e e d f f f . . 
+. f f f e e e e e e e f . . . . 
+. . f f b e e e e e f f . . . . 
+. . f f d d c e e f f e f . . . 
+. . . . f f f c d d b d d f . . 
+. . . . . f f d d d c d d f . . 
+. . . . . . f f f f f f f . . . 
+`,img`
+. . . . . . . f f f f f . . . . 
+. . . . . . f e e e e e f . . . 
+. . . . . f e e e d d d d f . . 
+. . . . f f e e d f d d f d c . 
+. . . f d d e e d f d d f d c . 
+. . . c d b e e d d d d e e d c 
+. . . c d b e e d d c d d d d c 
+. . . . c f e e e d d c c c c c 
+. . . . . f f e e e d d d d f . 
+. . . . f e e e e f f f f f . . 
+f f . f e e e e e e f f . . . . 
+f e . f e e f e e f e e f . . . 
+f e . f e e e f e e f e e f . . 
+f e f f e f b b f b d f d b f . 
+f f f f e b d d f d d f d d f . 
+. f f f f f f f f f f f f f . . 
+`]</field><data>{"commentRefs":[],"fieldData":{"frames":null}}</data></shadow></value><value name="frameInterval"><shadow type="timePicker" id="z(u~~xCnt?k-/r:5uvZ$"><field name="ms">100</field></shadow></value><value name="loop"><shadow type="toggleOnOff" id="4zWra2YoD3xkomrOa2[:"><field name="on">true</field></shadow></value></block></next></block></statement></block><block type="gamesetbackgroundimage" id="0#xD_7P]M7P`HmYa*4;u" disabled-reasons="ORPHANED_BLOCK,MANUALLY_DISABLED" x="637" y="301"><value name="img"><shadow type="background_image_picker" id="nZ*o]B.LX1w`q1rnFNwM" disabled-reasons="MANUALLY_DISABLED"><field name="img">img`
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+................................................................................................................................................................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value></block><block type="hudLife" id="tz1;KCj3(Tj!#Y!YE^[Y" disabled-reasons="ORPHANED_BLOCK,MANUALLY_DISABLED" x="-285" y="602"></block><block type="keyonevent" id="{xHNv;Yvz5X?P0b|QT-P" x="1247" y="594"><field name="button">controller.left</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="controls_if" id=".w/^p=X!WJY03+U]tKnf"><value name="IF0"><shadow type="logic_boolean" id="P2dJ@!?8s3TBAtU.z2/#"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="$$LYZ/4B9HGc{4ZnK(.N"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="q#}!o8cf}l)A!R|j^ovl"><field name="NUM">0</field></shadow><block type="Sprite_blockCombine_get" id="#P+~|{^H--n4{`L8?Rz+"><field name="property">Sprite.vy</field><value name="mySprite"><block type="variables_get" id="NIV;CTLI^ska{-C6(8e,"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value></block></value><value name="B"><shadow type="math_number" id="2Sb{4?pAAPdXg+WnW67h"><field name="NUM">0</field></shadow></value></block></value><statement name="DO0"><block type="Sprite_blockCombine_set" id="dzD[6vy#h.r`(4?P3eZh"><field name="property">Sprite.vy@set</field><value name="mySprite"><block type="variables_get" id="2}kobk7s!uOd$7/2a)/8"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="value"><shadow type="math_number" id="N5@9:[|}-(VXKBsIf%P1"><field name="NUM">-150</field></shadow></value></block></statement><next><block type="run_image_animation" id="9YpBXdI+yHMG!jrURMsg"><value name="sprite"><block type="variables_get" id="O}cfL0ip/!IF_/dBmy;y"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="frames"><shadow type="animation_editor" id="sWcea_=yP?9[l3~V(4{|"><field name="frames">[img`
+. . . . f f f f f . . . . . . . 
+. . . f e e e e e f . . . . . . 
+. . f d d d d e e e f . . . . . 
+. c d f d d f d e e f f . . . . 
+. c d f d d f d e e d d f . . . 
+c d e e d d d d e e b d c . . . 
+c d d d d c d d e e b d c . f f 
+c c c c c d d d e e f c . f e f 
+. f d d d d d e e f f . . f e f 
+. . f f f f f e e e e f . f e f 
+. . . . f e e e e e e e f f e f 
+. . . f e f f e f e e e e f f . 
+. . . f e f f e f e e e e f . . 
+. . . f d b f d b f f e f . . . 
+. . . f d d c d d b b d f . . . 
+. . . . f f f f f f f f f . . . 
+`,img`
+. . . . f f f f f . . . . . . . 
+. . . f e e e e e f . . . . . . 
+. . f d d d d e e e f . . . . . 
+. c d f d d f d e e f . . . . . 
+. c d f d d f d e e f f . . . . 
+c d e e d d d d e e d d f . . . 
+c d d d d c d d e e b d c . . . 
+c c c c c d d e e e b d c . f f 
+. f d d d d e e e f f c . f e f 
+. f f f f f f e e e e f . f e f 
+. f f f f e e e e e e e f f e f 
+f d d f d d f e f e e e e f f . 
+f d b f d b f e f e e e e f . . 
+f f f f f f f f f f f f e f . . 
+. . . . . . . . . f c d d f . . 
+. . . . . . . . . . f f f f . . 
+`,img`
+. . . . f f f f f . . . . . . . 
+. . . f e e e e e f . . . . . . 
+. . f d d d d e e e f f . . . . 
+. c d d d d d d e e d d f . . . 
+. c d f d d f d e e b d c . . . 
+c d d f d d f d e e b d c . f f 
+c d e e d d d d e e f c . f e f 
+c d d d d c d e e e f . . f e f 
+. f c c c d e e e f f . . f e f 
+. . f f f f f e e e e f . f e f 
+. . . . f e e e e e e e f f f . 
+. . f f e f e e f e e e e f . . 
+. f e f f e e f f f e e e f . . 
+f d d b d d c f f f f f f b f . 
+f d d c d d d f . . f c d d f . 
+. f f f f f f f . . . f f f . . 
+`,img`
+. . . . f f f f f . . . . . . . 
+. . . f e e e e e f f f . . . . 
+. . f d d d e e e e d d f . . . 
+. c d d d d d e e e b d c . . . 
+. c d d d d d d e e b d c . . . 
+c d d f d d f d e e f c . f f . 
+c d d f d d f d e e f . . f e f 
+c d e e d d d d e e f . . f e f 
+. f d d d c d e e f f . . f e f 
+. . f f f d e e e e e f . f e f 
+. . . . f e e e e e e e f f f . 
+. . . . f f e e e e e b f f . . 
+. . . f e f f e e c d d f f . . 
+. . f d d b d d c f f f . . . . 
+. . f d d c d d d f f . . . . . 
+. . . f f f f f f f . . . . . . 
+`,img`
+. . . . f f f f f . . . . . . . 
+. . . f e e e e e f . . . . . . 
+. . f d d d d e e e f . . . . . 
+. c d f d d f d e e f f . . . . 
+. c d f d d f d e e d d f . . . 
+c d e e d d d d e e b d c . . . 
+c d d d d c d d e e b d c . . . 
+c c c c c d d e e e f c . . . . 
+. f d d d d e e e f f . . . . . 
+. . f f f f f e e e e f . . . . 
+. . . . f f e e e e e e f . f f 
+. . . f e e f e e f e e f . e f 
+. . f e e f e e f e e e f . e f 
+. f b d f d b f b b f e f f e f 
+. f d d f d d f d d b e f f f f 
+. . f f f f f f f f f f f f f . 
+`]</field><data>{"commentRefs":[],"fieldData":{"frames":null}}</data></shadow></value><value name="frameInterval"><shadow type="timePicker" id="=8]MM~$,tU}BCouz6j#i"><field name="ms">100</field></shadow></value><value name="loop"><shadow type="toggleOnOff" id="+!8OqU0IatMi?~Nn1!N["><field name="on">true</field></shadow></value></block></next></block></statement></block><block type="spritesoverlap" id="m}kiBa?zV#SHeYGZ+K,~" x="372" y="780"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="(72?kXfsTXenAN_9YZs-"><mutation duplicateondrag="true" typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="V2oG]:7HgtZW0u8OL$N1"><field name="MEMBER">Projectile</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="rg-GrEo7!7KTs?J{==Kd"><mutation duplicateondrag="true" typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="E!uxbsfRU*U9VzJ4k1|m"><field name="MEMBER">Player</field></shadow></value><statement name="HANDLER"><block type="spritedestroy" id="aL+Xx_{o4m[DjxN}53k|"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><field name="effect">effects.spray</field><value name="sprite"><block type="argument_reporter_custom" id="1XO@0`9OswN72emCkx1c"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><next><block type="hudChangeLifeBy" id="!kG^U5tYA]Q8KIPsr01F"><value name="value"><shadow type="math_number" id="S]{QB%z09SS+eJM1Bo8o"><field name="NUM">-1</field></shadow></value><next><block type="spritesaytext" id="c4@=bW,3P^iVdMPmU`@U"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="2" _input_init="true"></mutation><value name="this"><block type="variables_get" id="4dV1*#skkA8]0Ku?=_9e"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="text"><shadow type="text" id="Fs{0C(,,.z)sXq[d]V7e"><field name="TEXT">not banana :(</field></shadow></value><value name="timeOnScreen"><shadow type="timePicker" id="_`b2rKHNkZ_g~mk{$v:)"><field name="ms">500</field></shadow></value><value name="animated"><shadow type="logic_boolean" id="E)g8@dG8nWY-jC[6O6Y:"><field name="BOOL">FALSE</field></shadow></value><next><block type="StatusBarSprite_blockCombine_change" id="_g8B~|l;wv}mI?V*W;]-"><field name="property">StatusBarSprite.value@set</field><value name="statusbar"><block type="variables_get" id="(5Q:Kk)-WKXCrS=i1HRx"><field name="VAR" id="=~pRiaXa^eZJ#fx$OL5.">statusbar</field></block></value><value name="value"><shadow type="math_number" id="`@KtW[6|gDcA7oGq@_cK"><field name="NUM">-20</field></shadow></value></block></next></block></next></block></next></block></statement></block><block type="timer_debounce" id="4k#J/2x=w,)7^5YD#i{9" disabled-reasons="ORPHANED_BLOCK,MANUALLY_DISABLED" x="-150" y="898"><value name="key"><shadow type="text" id="VoW=@f~Q~{9B2$UhHldY" disabled-reasons="MANUALLY_DISABLED"><field name="TEXT">action</field></shadow></value><value name="time"><shadow type="math_number" id=")FGkAr4dz`:-Bny/VBM$" disabled-reasons="MANUALLY_DISABLED"><field name="NUM">500</field></shadow></value></block><block type="gameinterval" id="J/h]|0b!%,s8F_,67j*U" x="-109" y="1044"><value name="period"><shadow type="timePicker" id="DC,bzvW4@FdiW,+tIR*r"><field name="ms">2000</field></shadow></value></block><block type="keyonevent" id="!C.3qg@YJ^uzd5v|sD4u" x="673" y="1146"><field name="button">controller.A</field><field name="event">ControllerButtonEvent.Pressed</field><statement name="HANDLER"><block type="controls_if" id="vpE/JIR9Gt~/OJAfd1Jx"><value name="IF0"><shadow type="logic_boolean" id=")!D}I^t:an8f?b[u*bkJ"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="S+Sw/I:G;F*^?9lqsF5r"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id=":^TNEc[[F9r29D9AGEWO"><field name="NUM">0</field></shadow><block type="Sprite_blockCombine_get" id="MSb.iH|r{#6;;PNLw9Bp"><field name="property">Sprite.vy</field><value name="mySprite"><block type="variables_get" id="6B3j`U7g?S@xeuYh]A|`"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value></block></value><value name="B"><shadow type="math_number" id="b67_VL)!@60YD|p49dcp"><field name="NUM">0</field></shadow></value></block></value><statement name="DO0"><block type="Sprite_blockCombine_set" id="VSyJ)x9};3f%)],bxZgI"><field name="property">Sprite.vy@set</field><value name="mySprite"><block type="variables_get" id="%53$jMWK0-6Y9/cWm3bD"><field name="VAR" id="{QrZF.2/7G9D`SLBOSF{">mySprite</field></block></value><value name="value"><shadow type="math_number" id="SDm-Kc^J,[4uC$3qx5!V"><field name="NUM">-150</field></shadow></value></block></statement></block></statement></block><block type="forever" id="P2!xON*oz*NAR,^kh55s" x="-94" y="1188"><statement name="HANDLER"><block type="device_pause" id="ZL*`jn9!G.NOnz4bt6Ug"><value name="pause"><shadow type="timePicker" id="`S?YPSEs0d/85wStNj^*"><field name="ms">1000</field></shadow></value><next><block type="variables_set" id="evO+K*|+5:ZY)^LtvF(c"><field name="VAR" id=",$mZaS)5w5i5/:-=W25]">bad fruit</field><value name="VALUE"><shadow type="math_number" id="gAB*^XK9-4!mOvxY5^8|"><field name="NUM">0</field></shadow><block type="spritescreate" id=";P#yDH{?P$1|{T+Q*(vZ"><value name="img"><shadow type="screen_image_picker" id="E(0BT8:Cxnm$/X8PX8e?"><field name="img">img`
+. . . . . . . e c 7 . . . . . . 
+. . . . e e e c 7 7 e e . . . . 
+. . c e e e e c 7 e 2 2 e e . . 
+. c e e e e e c 6 e e 2 2 2 e . 
+. c e e e 2 e c c 2 4 5 4 2 e . 
+c e e e 2 2 2 2 2 2 4 5 5 2 2 e 
+c e e 2 2 2 2 2 2 2 2 4 4 2 2 e 
+c e e 2 2 2 2 2 2 2 2 2 2 2 2 e 
+c e e 2 2 2 2 2 2 2 2 2 2 2 2 e 
+c e e 2 2 2 2 2 2 2 2 2 2 2 2 e 
+c e e 2 2 2 2 2 2 2 2 2 2 4 2 e 
+. e e e 2 2 2 2 2 2 2 2 2 4 e . 
+. 2 e e 2 2 2 2 2 2 2 2 4 2 e . 
+. . 2 e e 2 2 2 2 2 4 4 2 e . . 
+. . . 2 2 e e 4 4 4 2 e e . . . 
+. . . . . 2 2 e e e e . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="V85m4l4=@iwgE;ofG2jz"><field name="MEMBER">Projectile</field></shadow></value></block></value><next><block type="Sprite_blockCombine_set" id="?oU$f#-aU_mO,@h}IH_R"><field name="property">Sprite.x@set</field><value name="mySprite"><block type="variables_get" id="$E2)vr0KEGu.TOJg*j|K"><field name="VAR" id=",$mZaS)5w5i5/:-=W25]">bad fruit</field></block></value><value name="value"><block type="device_random" id="74d_}^@6=nWf.zH19FH|"><value name="min"><shadow type="math_number" id="GtR^(._QP`!3+r$s+l,~"><field name="NUM">0</field></shadow></value><value name="limit"><shadow type="math_number" id="b|yz+$bu)ZmCu7z,w+ZL"><field name="NUM">200</field></shadow></value></block></value><next><block type="Sprite_blockCombine_set" id="5#t-.Fy./g=?RVl`L?Lq"><field name="property">Sprite.ay@set</field><value name="mySprite"><block type="variables_get" id="Jzr$2]S0sID,xN~TS;X@"><field name="VAR" id=",$mZaS)5w5i5/:-=W25]">bad fruit</field></block></value><value name="value"><shadow type="math_number" id="MI]0%_n`N*8lUn5.#X7^"><field name="NUM">300</field></shadow></value></block></next></block></next></block></next></block></statement></block></xml>
